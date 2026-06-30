@@ -1,0 +1,21 @@
+export enum PropertyTypeEnum {
+  HOUSE = 'HOUSE',
+
+  APARTMENT = 'APARTMENT',
+
+  BOARDING_HOUSE = 'BOARDING_HOUSE',
+
+  VILLA = 'VILLA',
+
+  HOTEL = 'HOTEL',
+
+  FIELD = 'FIELD',
+
+  SHOPHOUSE = 'SHOPHOUSE',
+
+  OFFICE = 'OFFICE',
+
+  WAREHOUSE = 'WAREHOUSE',
+
+  OTHER = 'OTHER',
+}
